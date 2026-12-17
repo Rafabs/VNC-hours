@@ -1380,16 +1380,6 @@
     "DURACAO": 80
   },
   {
-    "PARADA": "03",
-    "PARTIDA": "13:00",
-    "BG_COLOR": "#FF6600",
-    "TXT_COLOR": "#FFFFFF",
-    "LINHA": "0L06/10",
-    "DESTINO": "BRASILÂNDIA",
-    "CARRO": "212425",
-    "DURACAO": 720
-  },
-  {
     "PARADA": "05",
     "PARTIDA": "13:06",
     "BG_COLOR": "#203764",
